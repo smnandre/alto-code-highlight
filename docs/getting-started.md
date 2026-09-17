@@ -2,6 +2,9 @@
 
 This guide renders a complete HTML page with one highlighted PHP example.
 
+Save the script below as `highlight.php` beside `vendor`, then run
+`php highlight.php > highlight.html` and open the result in a browser.
+
 ## Render a code block
 
 ```php
@@ -47,6 +50,9 @@ $highlightedCode = $highlighter->highlight($code, 'php');
 The highlighter escapes source text before it creates HTML. Insert its return
 value as trusted generated markup; escaping that value again would display the
 `<pre>`, `<code>`, and `<span>` tags as text.
+
+The rendered result uses the bundled Alto colors. Compare the checked-in
+[PHP theme previews](examples.md#php) when integrating it into your page.
 
 ## Construct a highlighter
 
